@@ -27,6 +27,7 @@ cask "mool" do
   ]
 
   caveats <<~EOS
+    Requires macOS 15.2 or later.
     Mool is not notarized by Apple. The first time you open it, macOS will block it.
     Go to System Settings → Privacy & Security and click "Open Anyway".
   EOS
