@@ -6,6 +6,8 @@ Homebrew casks by [Qais](https://qaishweidi.com).
 
 [Mool](https://mool.qaishweidi.com/) is a free, open-source Loom alternative for Mac.
 
+Requires macOS 15.2 or later.
+
 ```sh
 brew install --cask qais-hweidi/tap/mool
 ```
